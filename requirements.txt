@@ -1,0 +1,7 @@
+tensorflow-data-validation==1.15.1
+ml-metadata==1.15.0
+# newer Beam releases dropped dill, which tfx-bsl 1.15 still imports
+apache-beam[gcp]==2.53.0
+# used by run_notebook.py
+ipython
+nbformat

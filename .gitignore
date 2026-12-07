@@ -1,0 +1,5 @@
+# regenerated on every notebook run
+mlmd.sqlite
+__pycache__/
+.ipynb_checkpoints/
+.venv/

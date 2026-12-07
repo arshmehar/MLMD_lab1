@@ -1,0 +1,3210 @@
+datasets {
+  num_examples: 10000
+  features {
+    num_stats {
+      common_stats {
+        num_non_missing: 10000
+        min_num_values: 1
+        max_num_values: 1
+        avg_num_values: 1.0
+        num_values_histogram {
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          type: QUANTILES
+        }
+        tot_num_values: 10000
+      }
+      mean: 22.1675
+      std_dev: 19.386315889049165
+      min: 1.0
+      median: 8.0
+      max: 77.0
+      histograms {
+        buckets {
+          low_value: 1.0
+          high_value: 8.6
+          sample_count: 5050.600000000022
+        }
+        buckets {
+          low_value: 8.6
+          high_value: 16.2
+          sample_count: 103.82
+        }
+        buckets {
+          low_value: 16.2
+          high_value: 23.799999999999997
+          sample_count: 166.61902439024385
+        }
+        buckets {
+          low_value: 23.799999999999997
+          high_value: 31.4
+          sample_count: 1288.9683150592969
+        }
+        buckets {
+          low_value: 31.4
+          high_value: 39.0
+          sample_count: 2434.992660550452
+        }
+        buckets {
+          low_value: 39.0
+          high_value: 46.599999999999994
+          sample_count: 52.82115384615384
+        }
+        buckets {
+          low_value: 46.599999999999994
+          high_value: 54.199999999999996
+          sample_count: 5.955769230769232
+        }
+        buckets {
+          low_value: 54.199999999999996
+          high_value: 61.8
+          sample_count: 171.02307692307693
+        }
+        buckets {
+          low_value: 61.8
+          high_value: 69.39999999999999
+          sample_count: 7.7773399014778235
+        }
+        buckets {
+          low_value: 69.39999999999999
+          high_value: 77.0
+          sample_count: 717.422660098523
+        }
+      }
+      histograms {
+        buckets {
+          low_value: 1.0
+          high_value: 6.0
+          sample_count: 1154.0
+        }
+        buckets {
+          low_value: 6.0
+          high_value: 8.0
+          sample_count: 974.0
+        }
+        buckets {
+          low_value: 8.0
+          high_value: 8.0
+          sample_count: 974.0
+        }
+        buckets {
+          low_value: 8.0
+          high_value: 8.0
+          sample_count: 974.0
+        }
+        buckets {
+          low_value: 8.0
+          high_value: 8.0
+          sample_count: 974.0
+        }
+        buckets {
+          low_value: 8.0
+          high_value: 28.0
+          sample_count: 1545.0
+        }
+        buckets {
+          low_value: 28.0
+          high_value: 32.0
+          sample_count: 1097.5
+        }
+        buckets {
+          low_value: 32.0
+          high_value: 32.0
+          sample_count: 1097.5
+        }
+        buckets {
+          low_value: 32.0
+          high_value: 34.0
+          sample_count: 222.0
+        }
+        buckets {
+          low_value: 34.0
+          high_value: 77.0
+          sample_count: 988.0
+        }
+        type: QUANTILES
+      }
+    }
+    path {
+      step: "pickup_community_area"
+    }
+  }
+  features {
+    type: FLOAT
+    num_stats {
+      common_stats {
+        num_non_missing: 10000
+        min_num_values: 1
+        max_num_values: 1
+        avg_num_values: 1.0
+        num_values_histogram {
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          type: QUANTILES
+        }
+        tot_num_values: 10000
+      }
+      mean: 11.737813003694638
+      std_dev: 12.127496126134814
+      num_zeros: 17
+      median: 7.849999904632568
+      max: 700.0700073242188
+      histograms {
+        buckets {
+          high_value: 70.00700073242187
+          sample_count: 9991.035668789746
+        }
+        buckets {
+          low_value: 70.00700073242187
+          high_value: 140.01400146484374
+          sample_count: 0.996036801139171
+        }
+        buckets {
+          low_value: 140.01400146484374
+          high_value: 210.0210021972656
+          sample_count: 0.9960368011391709
+        }
+        buckets {
+          low_value: 210.0210021972656
+          high_value: 280.0280029296875
+          sample_count: 0.9960368011391713
+        }
+        buckets {
+          low_value: 280.0280029296875
+          high_value: 350.0350036621094
+          sample_count: 0.9960368011391713
+        }
+        buckets {
+          low_value: 350.0350036621094
+          high_value: 420.0420043945312
+          sample_count: 0.9960368011391705
+        }
+        buckets {
+          low_value: 420.0420043945312
+          high_value: 490.0490051269531
+          sample_count: 0.9960368011391713
+        }
+        buckets {
+          low_value: 490.0490051269531
+          high_value: 560.056005859375
+          sample_count: 0.9960368011391713
+        }
+        buckets {
+          low_value: 560.056005859375
+          high_value: 630.0630065917968
+          sample_count: 0.9960368011391705
+        }
+        buckets {
+          low_value: 630.0630065917968
+          high_value: 700.0700073242188
+          sample_count: 0.996036801139172
+        }
+      }
+      histograms {
+        buckets {
+          high_value: 4.840000152587891
+          sample_count: 1018.0
+        }
+        buckets {
+          low_value: 4.840000152587891
+          high_value: 5.449999809265137
+          sample_count: 1008.0
+        }
+        buckets {
+          low_value: 5.449999809265137
+          high_value: 6.25
+          sample_count: 1183.0
+        }
+        buckets {
+          low_value: 6.25
+          high_value: 7.0
+          sample_count: 796.0
+        }
+        buckets {
+          low_value: 7.0
+          high_value: 7.849999904632568
+          sample_count: 1073.0
+        }
+        buckets {
+          low_value: 7.849999904632568
+          high_value: 9.25
+          sample_count: 1068.0
+        }
+        buckets {
+          low_value: 9.25
+          high_value: 11.050000190734863
+          sample_count: 881.0
+        }
+        buckets {
+          low_value: 11.050000190734863
+          high_value: 14.649999618530273
+          sample_count: 975.0
+        }
+        buckets {
+          low_value: 14.649999618530273
+          high_value: 27.850000381469727
+          sample_count: 1005.0
+        }
+        buckets {
+          low_value: 27.850000381469727
+          high_value: 700.0700073242188
+          sample_count: 993.0
+        }
+        type: QUANTILES
+      }
+    }
+    path {
+      step: "fare"
+    }
+  }
+  features {
+    num_stats {
+      common_stats {
+        num_non_missing: 10000
+        min_num_values: 1
+        max_num_values: 1
+        avg_num_values: 1.0
+        num_values_histogram {
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          type: QUANTILES
+        }
+        tot_num_values: 10000
+      }
+      mean: 6.626399999999999
+      std_dev: 3.4038835232716176
+      min: 1.0
+      median: 7.0
+      max: 12.0
+      histograms {
+        buckets {
+          low_value: 1.0
+          high_value: 2.1
+          sample_count: 1470.0011904761868
+        }
+        buckets {
+          low_value: 2.1
+          high_value: 3.2
+          sample_count: 841.9896141215123
+        }
+        buckets {
+          low_value: 3.2
+          high_value: 4.300000000000001
+          sample_count: 867.0091954022975
+        }
+        buckets {
+          low_value: 4.300000000000001
+          high_value: 5.4
+          sample_count: 861.004761904762
+        }
+        buckets {
+          low_value: 5.4
+          high_value: 6.5
+          sample_count: 841.9833333333349
+        }
+        buckets {
+          low_value: 6.5
+          high_value: 7.6000000000000005
+          sample_count: 839.045995670996
+        }
+        buckets {
+          low_value: 7.6000000000000005
+          high_value: 8.700000000000001
+          sample_count: 885.9134090909074
+        }
+        buckets {
+          low_value: 8.700000000000001
+          high_value: 9.8
+          sample_count: 795.1052472527464
+        }
+        buckets {
+          low_value: 9.8
+          high_value: 10.9
+          sample_count: 916.8821925062872
+        }
+        buckets {
+          low_value: 10.9
+          high_value: 12.0
+          sample_count: 1681.0650602409667
+        }
+      }
+      histograms {
+        buckets {
+          low_value: 1.0
+          high_value: 2.0
+          sample_count: 1469.0
+        }
+        buckets {
+          low_value: 2.0
+          high_value: 3.0
+          sample_count: 841.0
+        }
+        buckets {
+          low_value: 3.0
+          high_value: 4.0
+          sample_count: 866.0
+        }
+        buckets {
+          low_value: 4.0
+          high_value: 5.0
+          sample_count: 860.0
+        }
+        buckets {
+          low_value: 5.0
+          high_value: 7.0
+          sample_count: 1679.0
+        }
+        buckets {
+          low_value: 7.0
+          high_value: 8.0
+          sample_count: 885.0
+        }
+        buckets {
+          low_value: 8.0
+          high_value: 9.0
+          sample_count: 794.0
+        }
+        buckets {
+          low_value: 9.0
+          high_value: 10.0
+          sample_count: 916.0
+        }
+        buckets {
+          low_value: 10.0
+          high_value: 11.0
+          sample_count: 824.0
+        }
+        buckets {
+          low_value: 11.0
+          high_value: 12.0
+          sample_count: 866.0
+        }
+        type: QUANTILES
+      }
+    }
+    path {
+      step: "trip_start_month"
+    }
+  }
+  features {
+    num_stats {
+      common_stats {
+        num_non_missing: 10000
+        min_num_values: 1
+        max_num_values: 1
+        avg_num_values: 1.0
+        num_values_histogram {
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          type: QUANTILES
+        }
+        tot_num_values: 10000
+      }
+      mean: 13.630400000000002
+      std_dev: 6.609568506339881
+      num_zeros: 414
+      median: 15.0
+      max: 23.0
+      histograms {
+        buckets {
+          high_value: 2.3
+          sample_count: 1039.985000000001
+        }
+        buckets {
+          low_value: 2.3
+          high_value: 4.6
+          sample_count: 338.21500000000003
+        }
+        buckets {
+          low_value: 4.6
+          high_value: 6.8999999999999995
+          sample_count: 215.89000000000001
+        }
+        buckets {
+          low_value: 6.8999999999999995
+          high_value: 9.2
+          sample_count: 982.9013043478274
+        }
+        buckets {
+          low_value: 9.2
+          high_value: 11.5
+          sample_count: 870.0086956521749
+        }
+        buckets {
+          low_value: 11.5
+          high_value: 13.799999999999999
+          sample_count: 972.0480000000014
+        }
+        buckets {
+          low_value: 13.799999999999999
+          high_value: 16.099999999999998
+          sample_count: 1508.9519999999975
+        }
+        buckets {
+          low_value: 16.099999999999998
+          high_value: 18.4
+          sample_count: 1179.0
+        }
+        buckets {
+          low_value: 18.4
+          high_value: 20.7
+          sample_count: 1302.0750000000003
+        }
+        buckets {
+          low_value: 20.7
+          high_value: 23.0
+          sample_count: 1590.925000000005
+        }
+      }
+      histograms {
+        buckets {
+          high_value: 2.0
+          sample_count: 1037.0
+        }
+        buckets {
+          low_value: 2.0
+          high_value: 8.0
+          sample_count: 1086.0
+        }
+        buckets {
+          low_value: 8.0
+          high_value: 10.0
+          sample_count: 910.0
+        }
+        buckets {
+          low_value: 10.0
+          high_value: 13.0
+          sample_count: 1378.0
+        }
+        buckets {
+          low_value: 13.0
+          high_value: 15.0
+          sample_count: 1003.0
+        }
+        buckets {
+          low_value: 15.0
+          high_value: 17.0
+          sample_count: 1053.0
+        }
+        buckets {
+          low_value: 17.0
+          high_value: 18.0
+          sample_count: 636.0
+        }
+        buckets {
+          low_value: 18.0
+          high_value: 20.0
+          sample_count: 1299.0
+        }
+        buckets {
+          low_value: 20.0
+          high_value: 22.0
+          sample_count: 1125.0
+        }
+        buckets {
+          low_value: 22.0
+          high_value: 23.0
+          sample_count: 473.0
+        }
+        type: QUANTILES
+      }
+    }
+    path {
+      step: "trip_start_hour"
+    }
+  }
+  features {
+    num_stats {
+      common_stats {
+        num_non_missing: 10000
+        min_num_values: 1
+        max_num_values: 1
+        avg_num_values: 1.0
+        num_values_histogram {
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          type: QUANTILES
+        }
+        tot_num_values: 10000
+      }
+      mean: 4.2005
+      std_dev: 2.011044442572068
+      min: 1.0
+      median: 4.0
+      max: 7.0
+      histograms {
+        buckets {
+          low_value: 1.0
+          high_value: 1.6
+          sample_count: 1282.9999999999986
+        }
+        buckets {
+          low_value: 1.6
+          high_value: 2.2
+          sample_count: 1275.996992481203
+        }
+        buckets {
+          low_value: 2.2
+          high_value: 2.8
+          sample_count: 5.990977443609019
+        }
+        buckets {
+          low_value: 2.8
+          high_value: 3.4
+          sample_count: 1324.012030075187
+        }
+        buckets {
+          low_value: 3.4
+          high_value: 4.0
+          sample_count: 1336.0
+        }
+        buckets {
+          low_value: 4.0
+          high_value: 4.6
+          sample_count: 5.987755102040812
+        }
+        buckets {
+          low_value: 4.6
+          high_value: 5.2
+          sample_count: 1463.0206786328995
+        }
+        buckets {
+          low_value: 5.2
+          high_value: 5.8
+          sample_count: 6.025301204819273
+        }
+        buckets {
+          low_value: 5.8
+          high_value: 6.3999999999999995
+          sample_count: 1662.9444468784252
+        }
+        buckets {
+          low_value: 6.3999999999999995
+          high_value: 7.0
+          sample_count: 1637.0218181818234
+        }
+      }
+      histograms {
+        buckets {
+          low_value: 1.0
+          high_value: 1.0
+          sample_count: 1277.0
+        }
+        buckets {
+          low_value: 1.0
+          high_value: 2.0
+          sample_count: 1280.0
+        }
+        buckets {
+          low_value: 2.0
+          high_value: 3.0
+          sample_count: 1328.0
+        }
+        buckets {
+          low_value: 3.0
+          high_value: 4.0
+          sample_count: 670.0
+        }
+        buckets {
+          low_value: 4.0
+          high_value: 4.0
+          sample_count: 670.0
+        }
+        buckets {
+          low_value: 4.0
+          high_value: 5.0
+          sample_count: 1467.0
+        }
+        buckets {
+          low_value: 5.0
+          high_value: 6.0
+          sample_count: 833.5
+        }
+        buckets {
+          low_value: 6.0
+          high_value: 6.0
+          sample_count: 833.5
+        }
+        buckets {
+          low_value: 6.0
+          high_value: 7.0
+          sample_count: 820.5
+        }
+        buckets {
+          low_value: 7.0
+          high_value: 7.0
+          sample_count: 820.5
+        }
+        type: QUANTILES
+      }
+    }
+    path {
+      step: "trip_start_day"
+    }
+  }
+  features {
+    num_stats {
+      common_stats {
+        num_non_missing: 10000
+        min_num_values: 1
+        max_num_values: 1
+        avg_num_values: 1.0
+        num_values_histogram {
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          type: QUANTILES
+        }
+        tot_num_values: 10000
+      }
+      mean: 1408301212.6799998
+      std_dev: 29156054.889275488
+      min: 1357000200.0
+      median: 1407027600.0
+      max: 1483116300.0
+      histograms {
+        buckets {
+          low_value: 1357000200.0
+          high_value: 1369611810.0
+          sample_count: 1040.3375862068965
+        }
+        buckets {
+          low_value: 1369611810.0
+          high_value: 1382223420.0
+          sample_count: 1190.5142656449555
+        }
+        buckets {
+          low_value: 1382223420.0
+          high_value: 1394835030.0
+          sample_count: 1377.8798554652215
+        }
+        buckets {
+          low_value: 1394835030.0
+          high_value: 1407446640.0
+          sample_count: 1442.4627371273712
+        }
+        buckets {
+          low_value: 1407446640.0
+          high_value: 1420058250.0
+          sample_count: 1335.536324786325
+        }
+        buckets {
+          low_value: 1420058250.0
+          high_value: 1432669860.0
+          sample_count: 1259.1424702058505
+        }
+        buckets {
+          low_value: 1432669860.0
+          high_value: 1445281470.0
+          sample_count: 1252.0083395107486
+        }
+        buckets {
+          low_value: 1445281470.0
+          high_value: 1457893080.0
+          sample_count: 669.0606361409141
+        }
+        buckets {
+          low_value: 1457893080.0
+          high_value: 1470504690.0
+          sample_count: 229.28181476246377
+        }
+        buckets {
+          low_value: 1470504690.0
+          high_value: 1483116300.0
+          sample_count: 203.77597014925374
+        }
+      }
+      histograms {
+        buckets {
+          low_value: 1357000200.0
+          high_value: 1369296000.0
+          sample_count: 1001.0
+        }
+        buckets {
+          low_value: 1369296000.0
+          high_value: 1380015000.0
+          sample_count: 1000.0
+        }
+        buckets {
+          low_value: 1380015000.0
+          high_value: 1388786400.0
+          sample_count: 1000.0
+        }
+        buckets {
+          low_value: 1388786400.0
+          high_value: 1398113100.0
+          sample_count: 1000.0
+        }
+        buckets {
+          low_value: 1398113100.0
+          high_value: 1407027600.0
+          sample_count: 1000.0
+        }
+        buckets {
+          low_value: 1407027600.0
+          high_value: 1416342600.0
+          sample_count: 1000.0
+        }
+        buckets {
+          low_value: 1416342600.0
+          high_value: 1426161600.0
+          sample_count: 999.0
+        }
+        buckets {
+          low_value: 1426161600.0
+          high_value: 1436203800.0
+          sample_count: 1000.0
+        }
+        buckets {
+          low_value: 1436203800.0
+          high_value: 1446339600.0
+          sample_count: 1000.0
+        }
+        buckets {
+          low_value: 1446339600.0
+          high_value: 1483116300.0
+          sample_count: 1000.0
+        }
+        type: QUANTILES
+      }
+    }
+    path {
+      step: "trip_start_timestamp"
+    }
+  }
+  features {
+    type: FLOAT
+    num_stats {
+      common_stats {
+        num_non_missing: 10000
+        min_num_values: 1
+        max_num_values: 1
+        avg_num_values: 1.0
+        num_values_histogram {
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          type: QUANTILES
+        }
+        tot_num_values: 10000
+      }
+      mean: 41.90324752578736
+      std_dev: 0.03740581827727429
+      min: 41.70658874511719
+      median: 41.89250946044922
+      max: 42.00962448120117
+      histograms {
+        buckets {
+          low_value: 41.70658874511719
+          high_value: 41.73689231872559
+          sample_count: 6.418016562310944
+        }
+        buckets {
+          low_value: 41.73689231872559
+          high_value: 41.76719589233399
+          sample_count: 7.756948407330976
+        }
+        buckets {
+          low_value: 41.76719589233399
+          high_value: 41.79749946594238
+          sample_count: 209.1272126321649
+        }
+        buckets {
+          low_value: 41.79749946594238
+          high_value: 41.82780303955078
+          sample_count: 24.15885215728538
+        }
+        buckets {
+          low_value: 41.82780303955078
+          high_value: 41.85810661315918
+          sample_count: 129.76546596740354
+        }
+        buckets {
+          low_value: 41.85810661315918
+          high_value: 41.88841018676758
+          sample_count: 3180.4198431122263
+        }
+        buckets {
+          low_value: 41.88841018676758
+          high_value: 41.91871376037598
+          sample_count: 3860.5645514633457
+        }
+        buckets {
+          low_value: 41.91871376037598
+          high_value: 41.94901733398437
+          sample_count: 1373.576497085302
+        }
+        buckets {
+          low_value: 41.94901733398437
+          high_value: 41.97932090759277
+          sample_count: 813.4676126126072
+        }
+        buckets {
+          low_value: 41.97932090759277
+          high_value: 42.00962448120117
+          sample_count: 394.7450000000186
+        }
+      }
+      histograms {
+        buckets {
+          low_value: 41.70658874511719
+          high_value: 41.87740707397461
+          sample_count: 1045.0
+        }
+        buckets {
+          low_value: 41.87740707397461
+          high_value: 41.8809928894043
+          sample_count: 1618.0
+        }
+        buckets {
+          low_value: 41.8809928894043
+          high_value: 41.884986877441406
+          sample_count: 581.0
+        }
+        buckets {
+          low_value: 41.884986877441406
+          high_value: 41.89204025268555
+          sample_count: 1141.0
+        }
+        buckets {
+          low_value: 41.89204025268555
+          high_value: 41.89250946044922
+          sample_count: 637.0
+        }
+        buckets {
+          low_value: 41.89250946044922
+          high_value: 41.899600982666016
+          sample_count: 1415.0
+        }
+        buckets {
+          low_value: 41.899600982666016
+          high_value: 41.90585708618164
+          sample_count: 565.0
+        }
+        buckets {
+          low_value: 41.90585708618164
+          high_value: 41.93465805053711
+          sample_count: 1006.0
+        }
+        buckets {
+          low_value: 41.93465805053711
+          high_value: 41.96581268310547
+          sample_count: 1084.0
+        }
+        buckets {
+          low_value: 41.96581268310547
+          high_value: 42.00962448120117
+          sample_count: 908.0
+        }
+        type: QUANTILES
+      }
+    }
+    path {
+      step: "pickup_latitude"
+    }
+  }
+  features {
+    type: FLOAT
+    num_stats {
+      common_stats {
+        num_non_missing: 10000
+        min_num_values: 1
+        max_num_values: 1
+        avg_num_values: 1.0
+        num_values_histogram {
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          type: QUANTILES
+        }
+        tot_num_values: 10000
+      }
+      mean: -87.65719779129029
+      std_dev: 0.06719734721224252
+      min: -87.91362762451172
+      median: -87.63330841064453
+      max: -87.57278442382812
+      histograms {
+        buckets {
+          low_value: -87.91362762451172
+          high_value: -87.87954330444336
+          sample_count: 587.623692974982
+        }
+        buckets {
+          low_value: -87.87954330444336
+          high_value: -87.845458984375
+          sample_count: 3.80625048408334
+        }
+        buckets {
+          low_value: -87.845458984375
+          high_value: -87.81137466430664
+          sample_count: 3.80625048408334
+        }
+        buckets {
+          low_value: -87.81137466430664
+          high_value: -87.77729034423828
+          sample_count: 5.662297140527016
+        }
+        buckets {
+          low_value: -87.77729034423828
+          high_value: -87.74320602416992
+          sample_count: 185.08713368595144
+        }
+        buckets {
+          low_value: -87.74320602416992
+          high_value: -87.70912170410156
+          sample_count: 119.70703932303637
+        }
+        buckets {
+          low_value: -87.70912170410156
+          high_value: -87.6750373840332
+          sample_count: 561.8517803517802
+        }
+        buckets {
+          low_value: -87.6750373840332
+          high_value: -87.64095306396484
+          sample_count: 2625.784322678846
+        }
+        buckets {
+          low_value: -87.64095306396484
+          high_value: -87.60686874389648
+          sample_count: 5843.752821406526
+        }
+        buckets {
+          low_value: -87.60686874389648
+          high_value: -87.57278442382812
+          sample_count: 62.91841147018661
+        }
+      }
+      histograms {
+        buckets {
+          low_value: -87.91362762451172
+          high_value: -87.69886016845703
+          sample_count: 1001.0
+        }
+        buckets {
+          low_value: -87.69886016845703
+          high_value: -87.65723419189453
+          sample_count: 1059.0
+        }
+        buckets {
+          low_value: -87.65723419189453
+          high_value: -87.65131378173828
+          sample_count: 941.0
+        }
+        buckets {
+          low_value: -87.65131378173828
+          high_value: -87.64264678955078
+          sample_count: 1031.0
+        }
+        buckets {
+          low_value: -87.64264678955078
+          high_value: -87.63330841064453
+          sample_count: 1028.0
+        }
+        buckets {
+          low_value: -87.63330841064453
+          high_value: -87.63274383544922
+          sample_count: 1008.0
+        }
+        buckets {
+          low_value: -87.63274383544922
+          high_value: -87.62887573242188
+          sample_count: 961.0
+        }
+        buckets {
+          low_value: -87.62887573242188
+          high_value: -87.62519073486328
+          sample_count: 1028.0
+        }
+        buckets {
+          low_value: -87.62519073486328
+          high_value: -87.6209945678711
+          sample_count: 962.0
+        }
+        buckets {
+          low_value: -87.6209945678711
+          high_value: -87.57278442382812
+          sample_count: 981.0
+        }
+        type: QUANTILES
+      }
+    }
+    path {
+      step: "pickup_longitude"
+    }
+  }
+  features {
+    type: FLOAT
+    num_stats {
+      common_stats {
+        num_non_missing: 9693
+        num_missing: 307
+        min_num_values: 1
+        max_num_values: 1
+        avg_num_values: 1.0
+        num_values_histogram {
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 969.3
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 969.3
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 969.3
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 969.3
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 969.3
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 969.3
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 969.3
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 969.3
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 969.3
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 969.3
+          }
+          type: QUANTILES
+        }
+        tot_num_values: 9693
+      }
+      mean: 41.90282761756695
+      std_dev: 0.03873545369245123
+      min: 41.66366958618164
+      median: 41.89321517944336
+      max: 42.01601028442383
+      histograms {
+        buckets {
+          low_value: 41.66366958618164
+          high_value: 41.69890365600586
+          sample_count: 6.5464597065705386
+        }
+        buckets {
+          low_value: 41.69890365600586
+          high_value: 41.73413772583008
+          sample_count: 10.627737749517907
+        }
+        buckets {
+          low_value: 41.73413772583008
+          high_value: 41.769371795654294
+          sample_count: 18.156093000341546
+        }
+        buckets {
+          low_value: 41.769371795654294
+          high_value: 41.804605865478514
+          sample_count: 197.00678601985197
+        }
+        buckets {
+          low_value: 41.804605865478514
+          high_value: 41.839839935302734
+          sample_count: 93.30468597582532
+        }
+        buckets {
+          low_value: 41.839839935302734
+          high_value: 41.875074005126955
+          sample_count: 720.3759953954311
+        }
+        buckets {
+          low_value: 41.875074005126955
+          high_value: 41.910308074951175
+          sample_count: 5749.785631982976
+        }
+        buckets {
+          low_value: 41.910308074951175
+          high_value: 41.94554214477539
+          sample_count: 1615.6844089115962
+        }
+        buckets {
+          low_value: 41.94554214477539
+          high_value: 41.98077621459961
+          sample_count: 986.2483165841367
+        }
+        buckets {
+          low_value: 41.98077621459961
+          high_value: 42.01601028442383
+          sample_count: 295.26388467375295
+        }
+      }
+      histograms {
+        buckets {
+          low_value: 41.66366958618164
+          high_value: 41.87400436401367
+          sample_count: 1043.0
+        }
+        buckets {
+          low_value: 41.87400436401367
+          high_value: 41.8809928894043
+          sample_count: 1565.0
+        }
+        buckets {
+          low_value: 41.8809928894043
+          high_value: 41.884986877441406
+          sample_count: 467.0
+        }
+        buckets {
+          low_value: 41.884986877441406
+          high_value: 41.89204025268555
+          sample_count: 1075.0
+        }
+        buckets {
+          low_value: 41.89204025268555
+          high_value: 41.89321517944336
+          sample_count: 856.0
+        }
+        buckets {
+          low_value: 41.89321517944336
+          high_value: 41.899600982666016
+          sample_count: 970.0
+        }
+        buckets {
+          low_value: 41.899600982666016
+          high_value: 41.90949630737305
+          sample_count: 818.0
+        }
+        buckets {
+          low_value: 41.90949630737305
+          high_value: 41.93465805053711
+          sample_count: 973.0
+        }
+        buckets {
+          low_value: 41.93465805053711
+          high_value: 41.95805740356445
+          sample_count: 963.0
+        }
+        buckets {
+          low_value: 41.95805740356445
+          high_value: 42.01601028442383
+          sample_count: 963.0
+        }
+        type: QUANTILES
+      }
+    }
+    path {
+      step: "dropoff_latitude"
+    }
+  }
+  features {
+    type: FLOAT
+    num_stats {
+      common_stats {
+        num_non_missing: 9693
+        num_missing: 307
+        min_num_values: 1
+        max_num_values: 1
+        avg_num_values: 1.0
+        num_values_histogram {
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 969.3
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 969.3
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 969.3
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 969.3
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 969.3
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 969.3
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 969.3
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 969.3
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 969.3
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 969.3
+          }
+          type: QUANTILES
+        }
+        tot_num_values: 9693
+      }
+      mean: -87.65391582794803
+      std_dev: 0.05578849416059361
+      min: -87.91362762451172
+      median: -87.63509368896484
+      max: -87.54093170166016
+      histograms {
+        buckets {
+          low_value: -87.91362762451172
+          high_value: -87.87635803222656
+          sample_count: 344.0744655296661
+        }
+        buckets {
+          low_value: -87.87635803222656
+          high_value: -87.8390884399414
+          sample_count: 2.933581551765554
+        }
+        buckets {
+          low_value: -87.8390884399414
+          high_value: -87.80181884765625
+          sample_count: 20.887243270648817
+        }
+        buckets {
+          low_value: -87.80181884765625
+          high_value: -87.7645492553711
+          sample_count: 58.633695155165896
+        }
+        buckets {
+          low_value: -87.7645492553711
+          high_value: -87.72727966308594
+          sample_count: 131.9079279442656
+        }
+        buckets {
+          low_value: -87.72727966308594
+          high_value: -87.69001007080078
+          sample_count: 385.00537493925407
+        }
+        buckets {
+          low_value: -87.69001007080078
+          high_value: -87.65274047851562
+          sample_count: 2170.905367859233
+        }
+        buckets {
+          low_value: -87.65274047851562
+          high_value: -87.61547088623047
+          sample_count: 6362.7120323312865
+        }
+        buckets {
+          low_value: -87.61547088623047
+          high_value: -87.57820129394531
+          sample_count: 201.2874451766469
+        }
+        buckets {
+          low_value: -87.57820129394531
+          high_value: -87.54093170166016
+          sample_count: 14.652866242038217
+        }
+      }
+      histograms {
+        buckets {
+          low_value: -87.91362762451172
+          high_value: -87.68751525878906
+          sample_count: 1014.0
+        }
+        buckets {
+          low_value: -87.68751525878906
+          high_value: -87.66352081298828
+          sample_count: 1003.0
+        }
+        buckets {
+          low_value: -87.66352081298828
+          high_value: -87.65587615966797
+          sample_count: 940.0
+        }
+        buckets {
+          low_value: -87.65587615966797
+          high_value: -87.64280700683594
+          sample_count: 1077.0
+        }
+        buckets {
+          low_value: -87.64280700683594
+          high_value: -87.63509368896484
+          sample_count: 814.0
+        }
+        buckets {
+          low_value: -87.63509368896484
+          high_value: -87.63274383544922
+          sample_count: 1232.0
+        }
+        buckets {
+          low_value: -87.63274383544922
+          high_value: -87.62910461425781
+          sample_count: 721.0
+        }
+        buckets {
+          low_value: -87.62910461425781
+          high_value: -87.62519073486328
+          sample_count: 1032.0
+        }
+        buckets {
+          low_value: -87.62519073486328
+          high_value: -87.62076568603516
+          sample_count: 955.0
+        }
+        buckets {
+          low_value: -87.62076568603516
+          high_value: -87.54093170166016
+          sample_count: 905.0
+        }
+        type: QUANTILES
+      }
+    }
+    path {
+      step: "dropoff_longitude"
+    }
+  }
+  features {
+    type: FLOAT
+    num_stats {
+      common_stats {
+        num_non_missing: 10000
+        min_num_values: 1
+        max_num_values: 1
+        avg_num_values: 1.0
+        num_values_histogram {
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          type: QUANTILES
+        }
+        tot_num_values: 10000
+      }
+      mean: 2.7548969964563845
+      std_dev: 6.413913699951115
+      num_zeros: 2741
+      median: 0.8999999761581421
+      max: 191.0
+      histograms {
+        buckets {
+          high_value: 19.1
+          sample_count: 9887.500010013591
+        }
+        buckets {
+          low_value: 19.1
+          high_value: 38.2
+          sample_count: 94.11110109752121
+        }
+        buckets {
+          low_value: 38.2
+          high_value: 57.300000000000004
+          sample_count: 5.305555555555555
+        }
+        buckets {
+          low_value: 57.300000000000004
+          high_value: 76.4
+          sample_count: 4.41610644257703
+        }
+        buckets {
+          low_value: 76.4
+          high_value: 95.5
+          sample_count: 1.44453781512605
+        }
+        buckets {
+          low_value: 95.5
+          high_value: 114.60000000000001
+          sample_count: 1.444537815126051
+        }
+        buckets {
+          low_value: 114.60000000000001
+          high_value: 133.70000000000002
+          sample_count: 1.444537815126051
+        }
+        buckets {
+          low_value: 133.70000000000002
+          high_value: 152.8
+          sample_count: 1.44453781512605
+        }
+        buckets {
+          low_value: 152.8
+          high_value: 171.9
+          sample_count: 1.44453781512605
+        }
+        buckets {
+          low_value: 171.9
+          high_value: 191.0
+          sample_count: 1.44453781512605
+        }
+      }
+      histograms {
+        buckets {
+          sample_count: 1370.5
+        }
+        buckets {
+          sample_count: 1370.5
+        }
+        buckets {
+          high_value: 0.10000000149011612
+          sample_count: 478.0
+        }
+        buckets {
+          low_value: 0.10000000149011612
+          high_value: 0.6000000238418579
+          sample_count: 975.0
+        }
+        buckets {
+          low_value: 0.6000000238418579
+          high_value: 0.8999999761581421
+          sample_count: 808.0
+        }
+        buckets {
+          low_value: 0.8999999761581421
+          high_value: 1.2999999523162842
+          sample_count: 1016.0
+        }
+        buckets {
+          low_value: 1.2999999523162842
+          high_value: 1.899999976158142
+          sample_count: 1001.0
+        }
+        buckets {
+          low_value: 1.899999976158142
+          high_value: 3.299999952316284
+          sample_count: 1015.0
+        }
+        buckets {
+          low_value: 3.299999952316284
+          high_value: 7.300000190734863
+          sample_count: 972.0
+        }
+        buckets {
+          low_value: 7.300000190734863
+          high_value: 191.0
+          sample_count: 994.0
+        }
+        type: QUANTILES
+      }
+    }
+    path {
+      step: "trip_miles"
+    }
+  }
+  features {
+    type: STRING
+    string_stats {
+      common_stats {
+        num_missing: 10000
+      }
+    }
+    path {
+      step: "pickup_census_tract"
+    }
+  }
+  features {
+    num_stats {
+      common_stats {
+        num_non_missing: 7148
+        num_missing: 2852
+        min_num_values: 1
+        max_num_values: 1
+        avg_num_values: 1.0
+        num_values_histogram {
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 714.8
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 714.8
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 714.8
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 714.8
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 714.8
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 714.8
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 714.8
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 714.8
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 714.8
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 714.8
+          }
+          type: QUANTILES
+        }
+        tot_num_values: 7148
+      }
+      mean: 17031341880.739227
+      std_dev: 330833.62717903795
+      min: 17031010201.0
+      median: 17031241300.0
+      max: 17031980100.0
+      histograms {
+        buckets {
+          low_value: 17031010201.0
+          high_value: 17031107190.9
+          sample_count: 3492.195962490229
+        }
+        buckets {
+          low_value: 17031107190.9
+          high_value: 17031204180.8
+          sample_count: 11.002765047008921
+        }
+        buckets {
+          low_value: 17031204180.8
+          high_value: 17031301170.7
+          sample_count: 754.239338536262
+        }
+        buckets {
+          low_value: 17031301170.7
+          high_value: 17031398160.6
+          sample_count: 956.8695890991128
+        }
+        buckets {
+          low_value: 17031398160.6
+          high_value: 17031495150.5
+          sample_count: 7.680888752910549
+        }
+        buckets {
+          low_value: 17031495150.5
+          high_value: 17031592140.4
+          sample_count: 2.2919492632659373
+        }
+        buckets {
+          low_value: 17031592140.4
+          high_value: 17031689130.3
+          sample_count: 2.2919492632659373
+        }
+        buckets {
+          low_value: 17031689130.3
+          high_value: 17031786120.2
+          sample_count: 11.716153648316967
+        }
+        buckets {
+          low_value: 17031786120.2
+          high_value: 17031883110.1
+          sample_count: 1556.868316309909
+        }
+        buckets {
+          low_value: 17031883110.1
+          high_value: 17031980100.0
+          sample_count: 352.84308758974845
+        }
+      }
+      histograms {
+        buckets {
+          low_value: 17031010201.0
+          high_value: 17031071100.0
+          sample_count: 736.0
+        }
+        buckets {
+          low_value: 17031071100.0
+          high_value: 17031081201.0
+          sample_count: 816.0
+        }
+        buckets {
+          low_value: 17031081201.0
+          high_value: 17031081403.0
+          sample_count: 758.0
+        }
+        buckets {
+          low_value: 17031081403.0
+          high_value: 17031081700.0
+          sample_count: 906.0
+        }
+        buckets {
+          low_value: 17031081700.0
+          high_value: 17031241300.0
+          sample_count: 359.0
+        }
+        buckets {
+          low_value: 17031241300.0
+          high_value: 17031320100.0
+          sample_count: 1146.0
+        }
+        buckets {
+          low_value: 17031320100.0
+          high_value: 17031320600.0
+          sample_count: 304.0
+        }
+        buckets {
+          low_value: 17031320600.0
+          high_value: 17031839100.0
+          sample_count: 764.0
+        }
+        buckets {
+          low_value: 17031839100.0
+          high_value: 17031839100.0
+          sample_count: 764.0
+        }
+        buckets {
+          low_value: 17031839100.0
+          high_value: 17031980100.0
+          sample_count: 595.0
+        }
+        type: QUANTILES
+      }
+    }
+    path {
+      step: "dropoff_census_tract"
+    }
+  }
+  features {
+    type: STRING
+    string_stats {
+      common_stats {
+        num_non_missing: 10000
+        min_num_values: 1
+        max_num_values: 1
+        avg_num_values: 1.0
+        num_values_histogram {
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          type: QUANTILES
+        }
+        tot_num_values: 10000
+      }
+      unique: 6
+      top_values {
+        value: "Cash"
+        frequency: 6590.0
+      }
+      top_values {
+        value: "Credit Card"
+        frequency: 3325.0
+      }
+      top_values {
+        value: "No Charge"
+        frequency: 60.0
+      }
+      top_values {
+        value: "Unknown"
+        frequency: 22.0
+      }
+      top_values {
+        value: "Pcard"
+        frequency: 2.0
+      }
+      top_values {
+        value: "Dispute"
+        frequency: 1.0
+      }
+      avg_length: 6.3646
+      rank_histogram {
+        buckets {
+          label: "Cash"
+          sample_count: 6590.0
+        }
+        buckets {
+          low_rank: 1
+          high_rank: 1
+          label: "Credit Card"
+          sample_count: 3325.0
+        }
+        buckets {
+          low_rank: 2
+          high_rank: 2
+          label: "No Charge"
+          sample_count: 60.0
+        }
+        buckets {
+          low_rank: 3
+          high_rank: 3
+          label: "Unknown"
+          sample_count: 22.0
+        }
+        buckets {
+          low_rank: 4
+          high_rank: 4
+          label: "Pcard"
+          sample_count: 2.0
+        }
+        buckets {
+          low_rank: 5
+          high_rank: 5
+          label: "Dispute"
+          sample_count: 1.0
+        }
+      }
+    }
+    path {
+      step: "payment_type"
+    }
+  }
+  features {
+    type: STRING
+    string_stats {
+      common_stats {
+        num_non_missing: 6558
+        num_missing: 3442
+        min_num_values: 1
+        max_num_values: 1
+        avg_num_values: 1.0
+        num_values_histogram {
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 655.8
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 655.8
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 655.8
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 655.8
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 655.8
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 655.8
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 655.8
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 655.8
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 655.8
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 655.8
+          }
+          type: QUANTILES
+        }
+        tot_num_values: 6558
+      }
+      unique: 46
+      top_values {
+        value: "Taxi Affiliation Services"
+        frequency: 3429.0
+      }
+      top_values {
+        value: "Dispatch Taxi Affiliation"
+        frequency: 1087.0
+      }
+      top_values {
+        value: "Blue Ribbon Taxi Association Inc."
+        frequency: 743.0
+      }
+      top_values {
+        value: "Choice Taxi Association"
+        frequency: 598.0
+      }
+      top_values {
+        value: "Northwest Management LLC"
+        frequency: 372.0
+      }
+      top_values {
+        value: "KOAM Taxi Association"
+        frequency: 153.0
+      }
+      top_values {
+        value: "Top Cab Affiliation"
+        frequency: 80.0
+      }
+      top_values {
+        value: "Chicago Elite Cab Corp. (Chicago Carriag"
+        frequency: 18.0
+      }
+      top_values {
+        value: "Chicago Medallion Leasing INC"
+        frequency: 16.0
+      }
+      top_values {
+        value: "Chicago Medallion Management"
+        frequency: 11.0
+      }
+      top_values {
+        value: "Chicago Elite Cab Corp."
+        frequency: 6.0
+      }
+      top_values {
+        value: "4197 - 41842 Royal Star"
+        frequency: 4.0
+      }
+      top_values {
+        value: "3623 - 72222 Arrington Enterprises"
+        frequency: 3.0
+      }
+      top_values {
+        value: "0118 - 42111 Godfrey S.Awir"
+        frequency: 3.0
+      }
+      top_values {
+        value: "5006 - 39261 Salifu Bawa"
+        frequency: 2.0
+      }
+      top_values {
+        value: "1085 - 72312 N and W Cab Co"
+        frequency: 2.0
+      }
+      top_values {
+        value: "0694 - 59280 Chinesco Trans Inc"
+        frequency: 2.0
+      }
+      top_values {
+        value: "C & D Cab Co Inc"
+        frequency: 1.0
+      }
+      top_values {
+        value: "6743 - Luhak Corp"
+        frequency: 1.0
+      }
+      top_values {
+        value: "6488 - 83287 Zuha Taxi"
+        frequency: 1.0
+      }
+      avg_length: 25.54727
+      rank_histogram {
+        buckets {
+          label: "Taxi Affiliation Services"
+          sample_count: 3429.0
+        }
+        buckets {
+          low_rank: 1
+          high_rank: 1
+          label: "Dispatch Taxi Affiliation"
+          sample_count: 1087.0
+        }
+        buckets {
+          low_rank: 2
+          high_rank: 2
+          label: "Blue Ribbon Taxi Association Inc."
+          sample_count: 743.0
+        }
+        buckets {
+          low_rank: 3
+          high_rank: 3
+          label: "Choice Taxi Association"
+          sample_count: 598.0
+        }
+        buckets {
+          low_rank: 4
+          high_rank: 4
+          label: "Northwest Management LLC"
+          sample_count: 372.0
+        }
+        buckets {
+          low_rank: 5
+          high_rank: 5
+          label: "KOAM Taxi Association"
+          sample_count: 153.0
+        }
+        buckets {
+          low_rank: 6
+          high_rank: 6
+          label: "Top Cab Affiliation"
+          sample_count: 80.0
+        }
+        buckets {
+          low_rank: 7
+          high_rank: 7
+          label: "Chicago Elite Cab Corp. (Chicago Carriag"
+          sample_count: 18.0
+        }
+        buckets {
+          low_rank: 8
+          high_rank: 8
+          label: "Chicago Medallion Leasing INC"
+          sample_count: 16.0
+        }
+        buckets {
+          low_rank: 9
+          high_rank: 9
+          label: "Chicago Medallion Management"
+          sample_count: 11.0
+        }
+        buckets {
+          low_rank: 10
+          high_rank: 10
+          label: "Chicago Elite Cab Corp."
+          sample_count: 6.0
+        }
+        buckets {
+          low_rank: 11
+          high_rank: 11
+          label: "4197 - 41842 Royal Star"
+          sample_count: 4.0
+        }
+        buckets {
+          low_rank: 12
+          high_rank: 12
+          label: "3623 - 72222 Arrington Enterprises"
+          sample_count: 3.0
+        }
+        buckets {
+          low_rank: 13
+          high_rank: 13
+          label: "0118 - 42111 Godfrey S.Awir"
+          sample_count: 3.0
+        }
+        buckets {
+          low_rank: 14
+          high_rank: 14
+          label: "5006 - 39261 Salifu Bawa"
+          sample_count: 2.0
+        }
+        buckets {
+          low_rank: 15
+          high_rank: 15
+          label: "1085 - 72312 N and W Cab Co"
+          sample_count: 2.0
+        }
+        buckets {
+          low_rank: 16
+          high_rank: 16
+          label: "0694 - 59280 Chinesco Trans Inc"
+          sample_count: 2.0
+        }
+        buckets {
+          low_rank: 17
+          high_rank: 17
+          label: "C & D Cab Co Inc"
+          sample_count: 1.0
+        }
+        buckets {
+          low_rank: 18
+          high_rank: 18
+          label: "6743 - Luhak Corp"
+          sample_count: 1.0
+        }
+        buckets {
+          low_rank: 19
+          high_rank: 19
+          label: "6488 - 83287 Zuha Taxi"
+          sample_count: 1.0
+        }
+        buckets {
+          low_rank: 20
+          high_rank: 20
+          label: "5997 - AW Services Inc."
+          sample_count: 1.0
+        }
+        buckets {
+          low_rank: 21
+          high_rank: 21
+          label: "5997 - 65283 AW Services Inc."
+          sample_count: 1.0
+        }
+        buckets {
+          low_rank: 22
+          high_rank: 22
+          label: "5874 - 73628 Sergey Cab Corp."
+          sample_count: 1.0
+        }
+        buckets {
+          low_rank: 23
+          high_rank: 23
+          label: "5864 - Thomas Owusu"
+          sample_count: 1.0
+        }
+        buckets {
+          low_rank: 24
+          high_rank: 24
+          label: "5864 - 73614 Thomas Owusu"
+          sample_count: 1.0
+        }
+        buckets {
+          low_rank: 25
+          high_rank: 25
+          label: "585 - Valley Cab Co"
+          sample_count: 1.0
+        }
+        buckets {
+          low_rank: 26
+          high_rank: 26
+          label: "5724 - KYVI Cab Inc"
+          sample_count: 1.0
+        }
+        buckets {
+          low_rank: 27
+          high_rank: 27
+          label: "5129 - Mengisti Taxi"
+          sample_count: 1.0
+        }
+        buckets {
+          low_rank: 28
+          high_rank: 28
+          label: "5129 - 98755 Mengisti Taxi"
+          sample_count: 1.0
+        }
+        buckets {
+          low_rank: 29
+          high_rank: 29
+          label: "5129 - 87128"
+          sample_count: 1.0
+        }
+        buckets {
+          low_rank: 30
+          high_rank: 30
+          label: "5074 - Ahzmi Inc"
+          sample_count: 1.0
+        }
+        buckets {
+          low_rank: 31
+          high_rank: 31
+          label: "5074 - 54002 Ahzmi Inc"
+          sample_count: 1.0
+        }
+        buckets {
+          low_rank: 32
+          high_rank: 32
+          label: "5006 - Salifu Bawa"
+          sample_count: 1.0
+        }
+        buckets {
+          low_rank: 33
+          high_rank: 33
+          label: "4623 - Jay Kim"
+          sample_count: 1.0
+        }
+        buckets {
+          low_rank: 34
+          high_rank: 34
+          label: "4615 - Tyrone Henderson"
+          sample_count: 1.0
+        }
+        buckets {
+          low_rank: 35
+          high_rank: 35
+          label: "4615 - 83503 Tyrone Henderson"
+          sample_count: 1.0
+        }
+        buckets {
+          low_rank: 36
+          high_rank: 36
+          label: "4053 - Adwar H. Nikola"
+          sample_count: 1.0
+        }
+        buckets {
+          low_rank: 37
+          high_rank: 37
+          label: "3897 - Ilie Malec"
+          sample_count: 1.0
+        }
+        buckets {
+          low_rank: 38
+          high_rank: 38
+          label: "3385 - 23210 Eman Cab"
+          sample_count: 1.0
+        }
+        buckets {
+          low_rank: 39
+          high_rank: 39
+          label: "3253 - 91138 Gaither Cab Co."
+          sample_count: 1.0
+        }
+        buckets {
+          low_rank: 40
+          high_rank: 40
+          label: "3201 - CID Cab Co Inc"
+          sample_count: 1.0
+        }
+        buckets {
+          low_rank: 41
+          high_rank: 41
+          label: "3201 - C&D Cab Co Inc"
+          sample_count: 1.0
+        }
+        buckets {
+          low_rank: 42
+          high_rank: 42
+          label: "3152 - 97284 Crystal Abernathy"
+          sample_count: 1.0
+        }
+        buckets {
+          low_rank: 43
+          high_rank: 43
+          label: "3011 - 66308 JBL Cab Inc."
+          sample_count: 1.0
+        }
+        buckets {
+          low_rank: 44
+          high_rank: 44
+          label: "2809 - 95474 C & D Cab Co Inc."
+          sample_count: 1.0
+        }
+        buckets {
+          low_rank: 45
+          high_rank: 45
+          label: "2733 - 74600 Benny Jona"
+          sample_count: 1.0
+        }
+      }
+    }
+    path {
+      step: "company"
+    }
+  }
+  features {
+    num_stats {
+      common_stats {
+        num_non_missing: 10000
+        min_num_values: 1
+        max_num_values: 1
+        avg_num_values: 1.0
+        num_values_histogram {
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          type: QUANTILES
+        }
+        tot_num_values: 10000
+      }
+      mean: 782.1365
+      std_dev: 1093.1501442472347
+      num_zeros: 325
+      median: 540.0
+      max: 72120.0
+      histograms {
+        buckets {
+          high_value: 7212.0
+          sample_count: 9991.132786885226
+        }
+        buckets {
+          low_value: 7212.0
+          high_value: 14424.0
+          sample_count: 0.9852459016393442
+        }
+        buckets {
+          low_value: 14424.0
+          high_value: 21636.0
+          sample_count: 0.9852459016393442
+        }
+        buckets {
+          low_value: 21636.0
+          high_value: 28848.0
+          sample_count: 0.9852459016393442
+        }
+        buckets {
+          low_value: 28848.0
+          high_value: 36060.0
+          sample_count: 0.9852459016393442
+        }
+        buckets {
+          low_value: 36060.0
+          high_value: 43272.0
+          sample_count: 0.9852459016393442
+        }
+        buckets {
+          low_value: 43272.0
+          high_value: 50484.0
+          sample_count: 0.9852459016393442
+        }
+        buckets {
+          low_value: 50484.0
+          high_value: 57696.0
+          sample_count: 0.9852459016393442
+        }
+        buckets {
+          low_value: 57696.0
+          high_value: 64908.0
+          sample_count: 0.9852459016393442
+        }
+        buckets {
+          low_value: 64908.0
+          high_value: 72120.0
+          sample_count: 0.9852459016393442
+        }
+      }
+      histograms {
+        buckets {
+          high_value: 180.0
+          sample_count: 1024.0
+        }
+        buckets {
+          low_value: 180.0
+          high_value: 300.0
+          sample_count: 1305.0
+        }
+        buckets {
+          low_value: 300.0
+          high_value: 360.0
+          sample_count: 721.0
+        }
+        buckets {
+          low_value: 360.0
+          high_value: 480.0
+          sample_count: 1381.0
+        }
+        buckets {
+          low_value: 480.0
+          high_value: 540.0
+          sample_count: 636.0
+        }
+        buckets {
+          low_value: 540.0
+          high_value: 660.0
+          sample_count: 1059.0
+        }
+        buckets {
+          low_value: 660.0
+          high_value: 840.0
+          sample_count: 1099.0
+        }
+        buckets {
+          low_value: 840.0
+          high_value: 1080.0
+          sample_count: 890.0
+        }
+        buckets {
+          low_value: 1080.0
+          high_value: 1560.0
+          sample_count: 889.0
+        }
+        buckets {
+          low_value: 1560.0
+          high_value: 72120.0
+          sample_count: 996.0
+        }
+        type: QUANTILES
+      }
+    }
+    path {
+      step: "trip_seconds"
+    }
+  }
+  features {
+    num_stats {
+      common_stats {
+        num_non_missing: 9677
+        num_missing: 323
+        min_num_values: 1
+        max_num_values: 1
+        avg_num_values: 1.0
+        num_values_histogram {
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 967.7
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 967.7
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 967.7
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 967.7
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 967.7
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 967.7
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 967.7
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 967.7
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 967.7
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 967.7
+          }
+          type: QUANTILES
+        }
+        tot_num_values: 9677
+      }
+      mean: 20.836209569081323
+      std_dev: 17.639716383953967
+      min: 1.0
+      median: 8.0
+      max: 77.0
+      histograms {
+        buckets {
+          low_value: 1.0
+          high_value: 8.6
+          sample_count: 4852.849999999981
+        }
+        buckets {
+          low_value: 8.6
+          high_value: 16.2
+          sample_count: 157.75
+        }
+        buckets {
+          low_value: 16.2
+          high_value: 23.799999999999997
+          sample_count: 282.1433962264152
+        }
+        buckets {
+          low_value: 23.799999999999997
+          high_value: 31.4
+          sample_count: 1524.1413863822863
+        }
+        buckets {
+          low_value: 31.4
+          high_value: 39.0
+          sample_count: 2129.115217391313
+        }
+        buckets {
+          low_value: 39.0
+          high_value: 46.599999999999994
+          sample_count: 78.62857142857142
+        }
+        buckets {
+          low_value: 46.599999999999994
+          high_value: 54.199999999999996
+          sample_count: 11.209890109890111
+        }
+        buckets {
+          low_value: 54.199999999999996
+          high_value: 61.8
+          sample_count: 154.0415384615385
+        }
+        buckets {
+          low_value: 61.8
+          high_value: 69.39999999999999
+          sample_count: 10.986666666666661
+        }
+        buckets {
+          low_value: 69.39999999999999
+          high_value: 77.0
+          sample_count: 476.1333333333332
+        }
+      }
+      histograms {
+        buckets {
+          low_value: 1.0
+          high_value: 6.0
+          sample_count: 1260.0
+        }
+        buckets {
+          low_value: 6.0
+          high_value: 7.0
+          sample_count: 703.0
+        }
+        buckets {
+          low_value: 7.0
+          high_value: 8.0
+          sample_count: 962.3333333333334
+        }
+        buckets {
+          low_value: 8.0
+          high_value: 8.0
+          sample_count: 962.3333333333334
+        }
+        buckets {
+          low_value: 8.0
+          high_value: 8.0
+          sample_count: 962.3333333333334
+        }
+        buckets {
+          low_value: 8.0
+          high_value: 26.0
+          sample_count: 957.0
+        }
+        buckets {
+          low_value: 26.0
+          high_value: 28.0
+          sample_count: 969.0
+        }
+        buckets {
+          low_value: 28.0
+          high_value: 32.0
+          sample_count: 1824.0
+        }
+        buckets {
+          low_value: 32.0
+          high_value: 33.0
+          sample_count: 256.0
+        }
+        buckets {
+          low_value: 33.0
+          high_value: 77.0
+          sample_count: 821.0
+        }
+        type: QUANTILES
+      }
+    }
+    path {
+      step: "dropoff_community_area"
+    }
+  }
+  features {
+    type: FLOAT
+    num_stats {
+      common_stats {
+        num_non_missing: 10000
+        min_num_values: 1
+        max_num_values: 1
+        avg_num_values: 1.0
+        num_values_histogram {
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          buckets {
+            low_value: 1.0
+            high_value: 1.0
+            sample_count: 1000.0
+          }
+          type: QUANTILES
+        }
+        tot_num_values: 10000
+      }
+      mean: 1.0796169999254865
+      std_dev: 2.142830851736101
+      num_zeros: 6832
+      max: 26.549999237060547
+      histograms {
+        buckets {
+          high_value: 2.654999923706055
+          sample_count: 8534.199959945658
+        }
+        buckets {
+          low_value: 2.654999923706055
+          high_value: 5.30999984741211
+          sample_count: 915.3000376701712
+        }
+        buckets {
+          low_value: 5.30999984741211
+          high_value: 7.964999771118165
+          sample_count: 322.8749302624993
+        }
+        buckets {
+          low_value: 7.964999771118165
+          high_value: 10.61999969482422
+          sample_count: 182.05364257712293
+        }
+        buckets {
+          low_value: 10.61999969482422
+          high_value: 13.274999618530273
+          sample_count: 27.790177588788556
+        }
+        buckets {
+          low_value: 13.274999618530273
+          high_value: 15.92999954223633
+          sample_count: 11.344888079212353
+        }
+        buckets {
+          low_value: 15.92999954223633
+          high_value: 18.584999465942385
+          sample_count: 1.6090909691412445
+        }
+        buckets {
+          low_value: 18.584999465942385
+          high_value: 21.23999938964844
+          sample_count: 1.6090909691412434
+        }
+        buckets {
+          low_value: 21.23999938964844
+          high_value: 23.894999313354493
+          sample_count: 1.6090909691412434
+        }
+        buckets {
+          low_value: 23.894999313354493
+          high_value: 26.549999237060547
+          sample_count: 1.6090909691412434
+        }
+      }
+      histograms {
+        buckets {
+          sample_count: 1138.6666666666667
+        }
+        buckets {
+          sample_count: 1138.6666666666667
+        }
+        buckets {
+          sample_count: 1138.6666666666667
+        }
+        buckets {
+          sample_count: 1138.6666666666667
+        }
+        buckets {
+          sample_count: 1138.6666666666667
+        }
+        buckets {
+          sample_count: 1138.6666666666667
+        }
+        buckets {
+          high_value: 1.0
+          sample_count: 341.0
+        }
+        buckets {
+          low_value: 1.0
+          high_value: 2.0
+          sample_count: 1171.0
+        }
+        buckets {
+          low_value: 2.0
+          high_value: 3.2300000190734863
+          sample_count: 657.0
+        }
+        buckets {
+          low_value: 3.2300000190734863
+          high_value: 26.549999237060547
+          sample_count: 999.0
+        }
+        type: QUANTILES
+      }
+    }
+    path {
+      step: "tips"
+    }
+  }
+}
